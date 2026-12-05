@@ -1,0 +1,20 @@
+{
+  "name": "aggdraw",
+  "package": "aggdraw",
+  "version": "1.0.0",
+  "title": "مكتبة aggdraw — مكتبة aggdraw للغة APL للغة APL",
+  "description": "مكتبة aggdraw للغة APL. كلمات عربية للغة APL تلف حزمة aggdraw.",
+  "entry": "aggdraw_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "aggdraw"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "aggdraw"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-aggdraw"
+}
